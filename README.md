@@ -2,8 +2,11 @@
 
 B.Tech 2024–2028, IC Design and Technology, Indian Institute of Technology Gandhinagar
 
-✉️ [ineesha.sankar@iitgn.ac.in](mailto:ineesha.sankar@iitgn.ac.in) · [ishasankar28@gmail.com](mailto:ishasankar28@gmail.com)<br>
-💼 [LinkedIn](https://www.linkedin.com/in/ineesha-sankar-117gn) · 🌐 [Website](https://isha2120.github.io/) · 📄 [CV](Ineesha_Sankar_CV.pdf)
+[![Email](https://img.shields.io/badge/ineesha.sankar%40iitgn.ac.in-1F4E79?style=flat&logo=maildotru&logoColor=white)](mailto:ineesha.sankar@iitgn.ac.in)
+[![Gmail](https://img.shields.io/badge/ishasankar28%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ishasankar28@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/in%2Fineesha--sankar--117gn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ineesha-sankar-117gn)
+[![Website](https://img.shields.io/badge/isha2120.github.io-555555?style=flat&logo=githubpages&logoColor=white)](https://isha2120.github.io/)
+[![CV](https://img.shields.io/badge/CV-PDF-6E4C9E?style=flat&logo=readdotcv&logoColor=white)](Ineesha_Sankar_CV.pdf)
 
 Hello! I am a third-year B.Tech student in Integrated Circuit Design and Technology at IIT Gandhinagar, focusing on analog, mixed-signal (AMS), and digital CMOS design.
 
