@@ -1,9 +1,9 @@
 ## 🌱 Hello! I'm Ineesha Sankar
 
-<a href="mailto:ineesha.sankar@iitgn.ac.in"><img align="right" width="44.5%" alt="Contact Me: ineesha.sankar@iitgn.ac.in" src="assets/email_iitgn_btn.svg"></a>
-<a href="Ineesha_Sankar_CV.pdf"><img align="right" width="12%" alt="Profile: CV" src="assets/cv_btn2.svg"></a>
-<a href="mailto:ishasankar28@gmail.com"><img align="right" width="44.5%" alt="ishasankar28@gmail.com" src="assets/email_gmail_btn.svg"></a>
-<a href="https://www.linkedin.com/in/ineesha-sankar-117gn"><img align="right" width="12%" alt="LinkedIn" src="assets/linkedin_btn.svg"></a>
+<a href="mailto:ineesha.sankar@iitgn.ac.in"><img align="right" width="45.25%" alt="Contact Me: ineesha.sankar@iitgn.ac.in" src="assets/btn_email_iitgn.svg"></a>
+<a href="Ineesha_Sankar_CV.pdf"><img align="right" width="10.5%" alt="Profile: CV" src="assets/btn_cv.svg"></a>
+<a href="mailto:ishasankar28@gmail.com"><img align="right" width="45.25%" alt="ishasankar28@gmail.com" src="assets/btn_email_gmail.svg"></a>
+<a href="https://www.linkedin.com/in/ineesha-sankar-117gn"><img align="right" width="10.5%" alt="LinkedIn" src="assets/btn_linkedin.svg"></a>
 
 📑 I am a third-year B.Tech student in Integrated Circuit Design and Technology at IIT Gandhinagar.
 
