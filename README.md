@@ -5,7 +5,9 @@
 <a href="mailto:ishasankar28@gmail.com"><img align="right" width="33.5%" alt="ishasankar28@gmail.com" src="assets/email_gmail.svg"></a>
 <a href="https://www.linkedin.com/in/ineesha-sankar-117gn"><img align="right" width="33.5%" alt="LinkedIn" src="assets/linkedin.svg"></a>
 
-📑 I am a third-year B.Tech student in Integrated Circuit Design and Technology at IIT Gandhinagar. I've done projects in semiconductor and IC design, spanning analog, mixed-signal (AMS) and digital VLSI, transistor-level circuit design, PCB design and hardware implementation.
+📑 I am a third-year B.Tech student in Integrated Circuit Design and Technology at IIT Gandhinagar. 
+
+🗺️ I've done projects in semiconductor and IC design, spanning analog, mixed-signal (AMS) and digital VLSI, transistor-level circuit design, PCB design and hardware implementation.
 
 <br clear="right">
 
