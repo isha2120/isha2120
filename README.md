@@ -1,15 +1,30 @@
 ## 🌱 Hello! I'm Ineesha Sankar
 
-<a href="mailto:ineesha.sankar@iitgn.ac.in"><img align="right" width="45.25%" alt="Contact Me: ineesha.sankar@iitgn.ac.in" src="assets/btn_email_iitgn.svg"></a>
-<a href="Ineesha_Sankar_CV.pdf"><img align="right" width="10.5%" alt="Profile: CV" src="assets/btn_cv.svg"></a>
-<a href="mailto:ishasankar28@gmail.com"><img align="right" width="45.25%" alt="ishasankar28@gmail.com" src="assets/btn_email_gmail.svg"></a>
-<a href="https://www.linkedin.com/in/ineesha-sankar-117gn"><img align="right" width="10.5%" alt="LinkedIn" src="assets/btn_linkedin.svg"></a>
+<table>
+<tr>
+<td valign="top">
 
 📑 I am a third-year B.Tech student in Integrated Circuit Design and Technology at IIT Gandhinagar.
 
 🗺️ I've done projects in semiconductor and IC design, spanning analog, mixed-signal (AMS) and digital VLSI, transistor-level circuit design, PCB design and hardware implementation.
 
-<br clear="right">
+</td>
+<td valign="top">
+
+<img alt="Profile" src="assets/head_profile.svg"><br>
+<a href="Ineesha_Sankar_CV.pdf"><img alt="CV" src="assets/pill_cv.svg"></a><br>
+<a href="https://www.linkedin.com/in/ineesha-sankar-117gn"><img alt="LinkedIn" src="assets/pill_linkedin.svg"></a>
+
+</td>
+<td valign="top">
+
+<img alt="Contact Me" src="assets/head_contact.svg"><br>
+<a href="mailto:ineesha.sankar@iitgn.ac.in"><img alt="ineesha.sankar@iitgn.ac.in" src="assets/pill_email_iitgn.svg"></a><br>
+<a href="mailto:ishasankar28@gmail.com"><img alt="ishasankar28@gmail.com" src="assets/pill_email_gmail.svg"></a>
+
+</td>
+</tr>
+</table>
 
 🛠️ My most recent design work in Cadence Virtuoso includes:
 
